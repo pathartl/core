@@ -1,0 +1,22 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "PJLink Projector",
+                "description": "Enter the connection details for your PJLink-enabled projector.",
+                "data": {
+                    "name": "Name",
+                    "host": "Host",
+                    "port": "Port",
+                    "password": "Password"
+                }
+            }
+        },
+        "error": {
+            "auth": "Authentication failed. Check the password and try again."
+        },
+        "abort": {
+            "already_configured": "This projector is already configured."
+        }
+    }
+}

@@ -1,8 +1,10 @@
-"""Constants for the PJLink integration."""
+DOMAIN = "pjlink"
 
-CONF_ENCODING = "encoding"
+CONF_HOST = "host"
+CONF_PORT = "port"
+CONF_PASSWORD = "password"
+CONF_NAME = "name"
 
 DEFAULT_PORT = 4352
-DEFAULT_ENCODING = "utf-8"
 
-DOMAIN = "pjlink"
+PLATFORMS = ["sensor", "switch", "select"]
